@@ -1,0 +1,15 @@
+---
+layout: base
+---
+
+<div class="prose region wrapper flow" style="--region-space-top: var(--space-xl-2xl)">
+  {% if subtitle %}
+  <div>
+    <p class="text-step-2">{{ subtitle | safe }}</p>
+  {% endif %}
+  <h1 class="gradient-text-linear">{{ title }}</h1>
+  {% if subtitle %}
+  </div>
+  {% endif %}
+  {{ content | safe }}
+</div>

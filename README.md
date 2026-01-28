@@ -1,46 +1,153 @@
-# Gridsome-grace, AKA [Grace Snow Design](https://www.gracesnowdesign.co.uk)
+# Eleventy Excellent
 
-This is a portfolio site built in 2020. It was a place to play with different front end tidbits and showcase my front end and design projects. It is very much a **work in progress!**
+Easy to use Eleventy starter, based on the workflow suggested by Andy Bell's [buildexcellentwebsit.es](https://buildexcellentwebsit.es/).
 
-## Tech stack chosen
+![GitHub Repo stars](https://img.shields.io/github/stars/madrilene/eleventy-excellent?style=flat-square&logo=github&logoColor=white&label=GitHub%20stars)
+[![Follow @lene@front-end.social](https://img.shields.io/mastodon/follow/109292536543732634?domain=https%3A%2F%2Ffront-end.social&style=flat-square&logo=Mastodon&logoColor=white&labelColor=%235B4BE1)](https://front-end.social/@lene)
 
-I designed several versions of this site in Adobe XD, and used Adobe illustrator for some of the svg icons. This site is built up from the base starter for new [Gridsome](https://gridsome.org/) projects, a static site generator using Vue.js.
+If you end up using this starter, feel free to send me a link, I'd love to see it!
 
-The design and layout is entirely my own work. I could have made this site a lot simpler but wanted to experiment with different techniques, especially CSS shapes, transforms and min-max font sizes.
+- [Eleventy Excellent](#eleventy-excellent)
+	- [Preview](#preview)
+	- [Features](#features)
+	- [First steps](#first-steps)
+	- [Development](#development)
+		- [Install dependencies](#install-dependencies)
+		- [Working locally](#working-locally)
+		- [Creating a production build](#creating-a-production-build)
+	- [Built with Eleventy Excellent](#built-with-eleventy-excellent)
+	- [Credits and Thank yous](#credits-and-thank-yous)
 
-Ideally, I'd like to add more functionality via gridsome plugins, make better use of vue components, reduce scss variables and streamline some of the scss (i.e. reduce repetition of some styles across pages). 
+## Preview
 
-But my time is limited and i am busy mentoring on Frontend Mentor and blogging over at [FEDmentor.dev](https://fedmentor.dev)
+https://GraceSnowDesign.co.uk/
 
-## License
+## Features
 
-This project is licensed under the terms of the GNU General Public License v3.0.
+**This starter includes:**
 
-Others are welcome to use this code as a base for their own projects, but with **explicit attibution and a link back to this repository**.
+- **Cube Boilerplate**: Created by Andy Bell, available under the MIT License. [View Repository](https://github.com/Set-Creative-Studio/cube-boilerplate)
+- Accessible site navigation, editable in `src/_data/navigation.js`
+- Image optimization with Eleventy-img _([see blog post](https://GraceSnowDesign.co.uk/blog/post-with-an-image/))_
+- Youtube embed with lite-youtube _([see blog post](https://GraceSnowDesign.co.uk/blog/post-with-a-video/))_
+- Easy resource fetching with eleventy-fetch _([see blog post](https://GraceSnowDesign.co.uk/blog/post-with-fetched-content/))_
+- Syntax highlighting via eleventy-plugin-syntaxhighlight _([see blog post](https://GraceSnowDesign.co.uk/blog/post-with-some-code/))_
+- Advanced markdown handling _([see blog post](https://GraceSnowDesign.co.uk/blog/post-with-all-the-markdown/))_
+- 301 redirects for Netlify _([see blog post](https://GraceSnowDesign.co.uk/blog/post-with-301-redirects/))_
+- Automatically generated Open Graph images for blog posts _([see blog post](https://GraceSnowDesign.co.uk/blog/open-graph-images/))_
+- Tailwind CSS - but not how you might expect _([see blog post](https://GraceSnowDesign.co.uk/blog/what-is-tailwind-css-doing-here/))_
+- XML-sitemap
+- dayjs handling dates & times
+- Bundling via esbuild
+- RSS feed (now you can add more than one)
+- Links to platforms and social media profiles
+- Mastodon domain verification snippet
+- carbon.txt - to show that their digital infrastructure runs on green electricity
+- Accessible dark and light mode based on user preference and custom toggle
+- Tags in blog posts
+- Accessible blog pagination
+- A styleguide™
 
-## How to use
+## First steps
 
-1. Clone this repo to a local directory on your machine
-2. Run `gridsome develop` to spin up a live development server at `http://localhost:8080`. This will include a link to explore the graph QL data layer at `http://localhost:8080/___explore`
-3. Run `gridsome build` to compile a production-ready version to the `dist` directory
+[Read the Get started docs!](https://GraceSnowDesign.co.uk/get-started/)
 
-**Happy coding!** 🎉🙌
+## Development
 
----
+### Install dependencies
 
-# Page speed Experiment
+```
+npm install
+```
 
-A new bit of CSS can improve page speed `content-visibility: auto`
+### Working locally
 
-Lots of blogs about this, like [this one](https://dev.to/dailydevtips1/i-made-my-website-28ms-faster-with-content-visibility-466e).
+Starts watch tasks to compile when changes detected
 
-I have created an `.auto-visible` class and added the css directly in a few components on the site.
+```
+npm start
+```
 
-## To test
+### Creating a production build
 
-1. Comment out all content-visibility
-2. Push to staging site
-3. Run lighthouse in private tab and note all results
-4. Add content-visibility to all below-fold parts of home page
-5. Re-push
-6. Re-run lighthouse and compare
+Minify JS, CSS and HTML.
+
+```
+npm run build
+```
+
+## Built with Eleventy Excellent
+
+[Sites that are based on / built with Eleventy Excellent. ](https://GraceSnowDesign.co.uk/built-with/)
+Add your site by submitting a pull request! :)
+
+## Credits and Thank yous
+
+**Andy Bell**
+
+> Be the browser's mentor, not its micromanager. Give the browser some solid rules and hints, then let it make the right decisions for the people that visit it, based on their device, connection quality and capabilities.
+
+- https://buildexcellentwebsit.es/
+- https://cube.fyi/
+- https://learneleventyfromscratch.com/
+
+**Heydon Pickering**
+
+Heydon creates some invaluable resources.
+
+- https://every-layout.dev/
+- https://inclusive-components.design/
+
+**Zach Leatherman**
+
+Zach is developing Eleventy and is constantly making it even better!
+
+- https://www.11ty.dev/
+- https://www.zachleat.com/
+
+**Stephanie Eckles**
+
+Stephanie provides a lot of resources for Eleventy and modern CSS.
+
+- https://smolcss.dev/
+- https://moderncss.dev/
+
+**Ryan Mulligan**
+
+I'm using Ryan's example of a breakout wrapper on this site.
+
+Also have a look at those codepens!
+
+- https://ryanmulligan.dev/
+- https://codepen.io/hexagoncircle/
+
+**Sara Soueidan**
+
+I took a close look at Sara's recommendations for accessible theme switch and pagination in the Practical Accessibility course
+
+- https://practical-accessibility.today/
+- https://www.sarasoueidan.com/
+
+**Steven Woodson**
+
+The style guide was inspired by a [great talk on the Eleventy Meetup](https://www.youtube.com/watch?v=3mhA2bH6q8s). Steven also wrote a [blog post](https://stevenwoodson.com/blog/eleventy-style-guide-generator-step-by-step-guide-adding-to-an-existing-site/) about that.
+
+**Aleksandr Hovhannisyan**
+
+Aleksandr seems to value a well-structured project just as much as I do. It was the repo from aleksandrhovhannisyan.com that inspired me to write the article [Organizing the Eleventy config file](https://www.lenesaile.com/en/blog/organizing-the-eleventy-config-file/). The 301 redirect solution I'm using is from Aleksandr's article.
+
+- https://github.com/AleksandrHovhannisyan
+- https://www.aleksandrhovhannisyan.com/blog/eleventy-netlify-redirects/
+
+**Manuel Matuzović**
+
+Manuel is an accessibility expert. The menu I was using as default up to v2, is very much inspired by an article Manuel wrote on web.dev.
+
+- https://web.dev/website-navigation/
+- https://www.matuzo.at/
+
+**Bernard Nijenhuis**
+
+Bernard wrote the article on which the Open Graph Images implementation is based.
+
+- https://bnijenhuis.nl/notes/automatically-generate-open-graph-images-in-eleventy/

@@ -1,26 +1,22 @@
 {
-  "eslint.codeActionsOnSave.mode": "problems",
-  "eslint.debug": true,
-  "vetur.format.defaultFormatter.js": "prettier-eslint",
-  "vetur.experimental.templateInterpolationService": true,
-  "vetur.format.options.useTabs": false,
-  "vetur.validation.template": false,
-  "vetur.format.defaultFormatter.html": "prettier",
   "workbench.colorCustomizations": {
-    "statusBar.background": "#2271c5",
-    "statusBar.foreground": "#e7e7e7",
-    "statusBarItem.hoverBackground": "#3d8bdd",
-    "tab.activeBorder": "#3d8bdd",
-    "titleBar.activeBackground": "#2271c5",
-    "titleBar.activeForeground": "#e7e7e7",
-    "titleBar.inactiveBackground": "#2271c599",
-    "titleBar.inactiveForeground": "#e7e7e799",
     "commandCenter.border": "#e7e7e799",
-    "sash.hoverBorder": "#3d8bdd",
-    "statusBarItem.remoteBackground": "#2271c5",
-    "statusBarItem.remoteForeground": "#e7e7e7"
+    "sash.hoverBorder": "#da7e8c",
+    "statusBar.background": "#ce5769",
+    "statusBar.foreground": "#e7e7e7",
+    "statusBarItem.hoverBackground": "#da7e8c",
+    "statusBarItem.remoteBackground": "#ce5769",
+    "statusBarItem.remoteForeground": "#e7e7e7",
+    "tab.activeBorder": "#da7e8c",
+    "titleBar.activeBackground": "#ce5769",
+    "titleBar.activeForeground": "#e7e7e7",
+    "titleBar.inactiveBackground": "#ce576999",
+    "titleBar.inactiveForeground": "#e7e7e799"
   },
-  "peacock.color": "#2271c5",
-  "peacock.affectActivityBar": false,
-  "prettier.singleQuote": true
+  "peacock.color": "#ce5769",
+  "tailwindCSS.includeLanguages": {
+    "jinja-html": "html",
+    "jinja": "html",
+    "njk": "html"
+  }
 }

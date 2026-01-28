@@ -1,0 +1,8 @@
+.logo {
+  --gutter: var(--space-xs);
+  padding: 0 var(--space-s) 0;
+  font-size: var(--size-step-0);
+  text-decoration: none;
+  border-radius: var(--border-radius-xl);
+  margin-block: 1em;
+}

@@ -1,0 +1,34 @@
+/* Callout component styles */
+.callout {
+  padding: var(--space-s-m);
+  margin-block: var(--space-m);
+  border-inline-start: 4px solid;
+  border-radius: var(--border-radius-medium);
+  background-color: var(--color-bg-accent);
+}
+
+.callout__title {
+  font-weight: var(--font-bold);
+  margin-block-end: var(--space-3xs);
+}
+
+.callout__content {
+  margin: 0;
+}
+
+/* Type variations */
+.callout--note {
+  border-color: var(--color-primary);
+}
+
+.callout--tip {
+  border-color: green;
+}
+
+.callout--warning {
+  border-color: orange;
+}
+
+.callout--info {
+  border-color: dodgerblue;
+}

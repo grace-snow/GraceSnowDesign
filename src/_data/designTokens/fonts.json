@@ -1,0 +1,39 @@
+{
+  "description": "Each array of fonts creates a priority-based order. The first font in the array should be the ideal font, followed by sensible, web-safe fallbacks",
+  "items": [
+    {
+      "description": "Display font stack for headings and large text. Cairo is made for headlines and big statements, are low contrast and spaced tightly, with a large x-height and open counters.",
+      "name": "Display",
+      "value": [
+        "Cairo",
+        "Segoe UI",
+        "Roboto",
+        "Arial",
+        "sans-serif"
+      ]
+    },
+    {
+      "description": "Base font stack for body text. Atkinson Hyperlegible, named after the founder of the Braille Institute, has been developed specifically to increase legibility for readers with low vision, and to improve comprehension.",
+      "name": "Base",
+      "value": [
+        "Atkinson Hyperlegible",
+        "system-ui",
+        "sans-serif"
+      ]
+    },
+    {
+      "description": "Monospace font for code and preformatted text.",
+      "name": "Mono",
+      "value": [
+        "ui-monospace",
+        "Cascadia Code",
+        "Source Code Pro",
+        "Menlo",
+        "Consolas",
+        "DejaVu Sans Mono",
+        "monospace"
+      ]
+    }
+  ],
+  "title": "Fonts"
+}

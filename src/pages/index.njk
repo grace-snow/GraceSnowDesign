@@ -1,0 +1,64 @@
+---
+layout: base
+permalink: /index.html
+title: 'The web is for everyone'
+subtitle: "I care about making web stuff that's easy to use and inclusive."
+description: 'Ex-designer and front-end developer now working solely in accessibility.'
+blog:
+  title: 'Blog'
+  intro: "Don't know if I'll even have a blog or not, but here's a placeholder."
+---
+
+<div class="wrapper">
+  <header class="full | section" style="--spot-color: var(--color-quinary)">
+    <div class="section__inner flow region wrapper">
+      <h1 class="text-center" style="color: var(--color-light);">{{ title }}</h1>
+      <p class="text-center mx-auto subtitle text-step-1" style="color: var(--color-light); max-width: var(--text-limit-sm);">{{ subtitle }}</p>
+    </div>
+    {% svg "divider/waves", null, "divider" %}
+  </header>
+
+  <article class="full | region">
+    <div class="wrapper">
+      <div class="grid" data-layout="50-50">
+        <div class="prose flow">
+          <h2 id="an-eleventy-starter">Who am I?</h2>
+          <p>
+            I'm Grace, an accessibility consultant and front end developer based on the Wirral, UK. I care deeply about equality and try to keep user needs and inclusivity at the center of every project I work on.
+          </p>
+          <p>
+            Get in touch if you need support. Whether it's audits, training, design, code remediation, mentoring or strategy — I can
+            help!
+          </p>
+          <p>
+            Beyond work, I love being outside, singing in choirs, cuddling my cats, and sampling craft ales in beer gardens with friends.
+          </p>
+          <p>
+            <a href="/aboutNew/" class="button">More about me &rarr;</a>
+          </p>
+        </div>
+        <div>
+          <img src="/assets/images/template/gs_sefton.jpg" alt="Grace smiling in front of the lake in Sefton Park, Liverpool, wearing a teal puffer jacket and multicolored scarf." />
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <section class="full | region">
+    <div class="prose wrapper flow">
+      <h2>{{ blog.title }}</h2>
+      {% if blog.intro %}
+        <p>{{ blog.intro }}</p>
+      {% endif %}
+      <div class="feature |  region region-space-l">
+        <custom-masonry layout="50-50">
+          {% set itemList = collections.allPosts %}
+					{% asyncEach item in itemList.slice(0, 4) %}
+            {% set headingLevel = "h3" %}
+						{% include "partials/card-blog.njk" %}
+					{% endeach %}
+        </custom-masonry>
+      </div>
+    </div>
+  </section>
+</div>

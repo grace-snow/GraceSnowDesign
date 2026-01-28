@@ -1,9 +1,17 @@
-*.log
-.cache
-.DS_Store
-src/.temp
+# Node modules
 node_modules
+
+## Logs
+*.log
+.DS_Store
+
+# generated files
 dist
+src/_includes/css
+src/_includes/scripts
+
+# cache
+.cache
+
+# secret data
 .env
-.env.*
-*.code-workspace
